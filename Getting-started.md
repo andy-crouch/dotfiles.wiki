@@ -1,4 +1,3 @@
-![](getting-started.png)
 In order to get started you should clone this repository with the following command:
 
 ```
@@ -21,3 +20,5 @@ If you want to just install my environment then ensure you have the applications
 cd ~/.dotfiles
 ./dotfiles -i
 ```
+
+![](getting-started.png)
