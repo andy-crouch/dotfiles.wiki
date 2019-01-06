@@ -1,3 +1,4 @@
+![](getting-started.png)
 In order to get started you should clone this repository with the following command:
 
 ```
