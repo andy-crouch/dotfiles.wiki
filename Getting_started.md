@@ -16,7 +16,7 @@ To run the ***test.sh*** script in the root of the .dotfiles/ directory you will
 
 ### Installing
 
-If you want to just install my environment then ensure you have the applications installed in the [Prerequisites](prerequisites) section above and run:
+If you want to just install my environment then ensure you have the applications installed in the prerequisites section above and run:
 
 ```
 cd ~/.dotfiles
