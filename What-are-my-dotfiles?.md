@@ -1,6 +1,6 @@
 ![](https://github.com/andy-crouch/dotfiles/blob/master/dotfiles.png)
 
-# What are my dotfiles?
+
 
 This repository contains the various dotfiles and configuration settings that I use to power my *nix based environments.  I currently use [Manjaro i3 Community Edition ](http://www.dropwizard.io/1.0.2/docs/) across a range of laptops and Virtual Machines.  I also use Cygwin via the [Babun project](https://babun.github.io/) on Windows and occasionally WLS in Windows 10.
 
