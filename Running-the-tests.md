@@ -6,3 +6,5 @@ cd ~/.dotfiles
 ```
 
 Any errors or linting issues will be streamed to the console.
+
+![](tests.png)
