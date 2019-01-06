@@ -1,5 +1,5 @@
 [Home](./home)
-* [Getting started](./Getting_started)
+* [Getting started](./Getting started)
 * [Running the tests](./Running_the_tests)
 
 [The _dotfiles_ script](./The_dotfiles_script)
