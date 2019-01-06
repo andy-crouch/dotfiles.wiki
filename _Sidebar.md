@@ -1,6 +1,6 @@
 [Home](./home)
 * [Getting started](./Getting_started)
-* [Running the tests](./Running_the_tests)
+* [Running the tests](./Running-the-tests)
 
 [The _dotfiles_ script](./The_dotfiles_script)
 * [Initial installation](./Initial_installation)
